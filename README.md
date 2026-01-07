@@ -20,8 +20,7 @@ Dataset
   - Total Visits
   - Last Activity
   - Demographic and behavioral attributes
-
-> Note: Certain categorical values such as "Select" were treated as missing values during preprocessing.
+(Certain categorical values such as "Select" were treated as missing values during preprocessing)
 > Note: The dataset is part of an academic case study and is not publicly shareable.
 
 Tools & Technologies
@@ -59,6 +58,8 @@ Key Outcomes:
 - Actionable lead scoring framework
 - Strong balance between business goals and model performance
 
-Author
+**Author
+
 Padma Sai Vayigandla
-Data Science Learner
+
+Data Science Learner**
