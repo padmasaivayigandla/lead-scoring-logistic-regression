@@ -58,8 +58,8 @@ Key Outcomes:
 - Actionable lead scoring framework
 - Strong balance between business goals and model performance
 
-**Author
+Author
 
 Padma Sai Vayigandla
 
-Data Science Learner**
+Data Science Learner
